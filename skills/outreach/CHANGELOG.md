@@ -1,0 +1,32 @@
+# Changelog
+
+## V11 — 2026-12-15
+
+- Adopted the manager's GT emails as the standard for voice, structure and length.
+- Five-paragraph structure: standard introduction, hook and alignment, "As part of our 2027..." intent, "Could you please share...?" request, "We look forward..." closing.
+- Standard introduction: "an AI-powered property intelligence platform that helps title and real estate professionals streamline...", with audience-matched items.
+- Added the expert article contribution route for publications with contributor sections.
+- Fuller request lists (media kit, editorial calendar, packages, pricing, audience demographics; or eligibility, benefits, annual fees, application process).
+- Kept verified hooks and contacts, the no-generic gate, no metrics, separate routes and approval rules.
+- Replaced the example files with the six manager GT email subjects and bodies, transcribed verbatim from the Word document.
+- Preserved V10 historical research notes and restored company/guide and local-workflow verification. Clarified the verified contact-form fallback, dynamic planning year, expert-article paragraph exception and research-only output. No change to live GitHub.
+
+## V10 — 2026-12-15
+
+- Three short paragraphs; plain membership and advertising main lines.
+
+## V9 — 2026-12-15
+
+- Four-paragraph structure, research gate, contact rules, follow-up schedule, output hygiene.
+
+## V8 — 2026-12-15
+
+- Three-paragraph structure with combined hook and objective.
+
+## V7 — 2026-12-15
+
+- Research-to-hook workflow; association benchmark; publication examples.
+
+## Earlier versions — retained learning
+
+- V2–V6: research-first workflow, people-plus-platform positioning, media-kit route, separate membership and advertising intent, safeguards against unsupported claims.
