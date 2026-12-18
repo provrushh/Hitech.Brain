@@ -8,7 +8,7 @@ Source of truth for tasks: Google Sheet **HitechDataBase → My Tasks** (`1AB7vV
 
 ## 🌅 Morning (weekdays ~9:15 IST)
 1. Read My Tasks. Open items = Completed is FALSE.
-2. Run the news radar (`provrushh/Hitech.News` → SKILL.md), keeping only the **top 3–5** items.
+2. Run a **full** news radar (`provrushh/Hitech.News`): every source and every search topic, keeping every item that scores 7+ (no cap), grouped High / Medium.
 3. Send one short message:
 ```
 ☀️ Good morning, <date>
@@ -20,17 +20,12 @@ Source of truth for tasks: Google Sheet **HitechDataBase → My Tasks** (`1AB7vV
 ➕ Paste-ready rows (Market Radar / Ideas) if any
 ```
 
-## 🌙 Evening (weekdays ~18:45 IST)
-1. Read My Tasks again.
-2. Send:
-```
-🌙 Day wrap-up, <date>
-✅ Done today: ticked items
-⏳ Still open → carries to tomorrow
-🔥 Tomorrow's top 3
-💡 Anything to add (paste-ready task rows)
-```
-Unticked tasks stay in the sheet, so they roll over to tomorrow automatically.
+## 🌙 Evening check-in (weekdays 6:45 PM IST)
+1. Read My Tasks (+ anything dated today in Market Radar / Ideas).
+2. **If tasks are still open:** ✅ done so far · ⏳ still open · ❓ "What have you done so far today?" · 🔥 tomorrow's top 3.
+3. **If everything is ticked:** ✅ all done · 📊 today in one line · 🔥 tomorrow's plan + paste-ready task rows.
+4. If he replies, update the summary and give paste-ready My Tasks rows.
+Unticked tasks stay in the sheet, so they roll over automatically. Each run stays in the scheduled task history, so it can be reopened the next day.
 
 ## Rules
 - WhatsApp style: short, no fluff, fits on one phone screen.
