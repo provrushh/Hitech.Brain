@@ -28,7 +28,15 @@ Title · audience · format · core argument · flow (3–5 beats) · evidence n
 | Blog (SEO) | One search intent answered fully |
 | Guest article | Industry insight first, product almost absent, follow the publication's rules |
 
+## Guest article rules
+- Lead with an industry insight, not a Hitech sales pitch
+- Match the publication's audience, style and contributor rules
+- No thin keyword articles or disguised ads
+- Include evidence and a useful takeaway
+- If the full draft is asked for, write it directly. Otherwise give the idea brief first
+
 ## SEO / AEO / GEO
+- If stronger SEO instructions already exist in the environment, follow them. Don't overwrite them
 - Primary keyword in the first 100 words when it reads naturally
 - Headings that follow reader questions. Answer the main question early
 - Clear, quotable definitions. Consistent entity names

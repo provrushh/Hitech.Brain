@@ -37,5 +37,8 @@ Collect → classify → extract → normalize → link related records → conf
 ## What we never say
 "100% accurate" · "fully autonomous title search" · "replaces examiners" · "eliminates fraud" · guaranteed savings or turnaround · that Hitech i2i issues commitments or policies, owns title plants, or replaces legal review.
 
+## Marketing channels (user context, confirm what's active)
+LinkedIn organic · organic + paid SEO · guest posts and outreach · AEO / GEO (AI-search visibility) · YouTube · performance marketing under consideration. Sales and marketing share buyer objections and insights.
+
 ## Contact on the one-pager
 Shachi Banthia-Burgess, Product & Growth Strategy.

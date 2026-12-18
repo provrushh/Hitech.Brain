@@ -13,6 +13,7 @@ knowledge/
   competitors.md           ← competitor starting reference
   outreach-strategy.md     ← membership / media kit / contributor approach
   content-playbook.md      ← story structures and editorial test
+  research-rules.md        ← verification rules + publication scoring
   data-map.md              ← where every piece of data lives
 skills/
   outreach/                ← GT-standard outreach emails (V11)

@@ -35,7 +35,7 @@ Full map: `knowledge/data-map.md`.
 | YouTube / video scripts and prompts | `skills/video-director/` |
 | Daily or weekly news | `Hitech.News` repo |
 | Competitors | `knowledge/competitors.md` + `skills/competitor-intel/` |
-| Checking a claim or idea before use | `skills/fact-check/` |
+| Checking a claim or idea before use | `skills/fact-check/` + `knowledge/research-rules.md` |
 | Reading or updating the Google Sheet | `skills/hitech-database/` |
 | Morning list / evening wrap-up | `skills/daily-routine/` |
 
