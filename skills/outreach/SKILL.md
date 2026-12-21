@@ -34,7 +34,9 @@ Record, with URL and the date you checked:
 - **Hooks:** named programs, events, newsletters, committees, help desks or coverage. Use official names.
 - **Audience:** e.g. North Carolina's title professionals.
 - **Offering:** membership categories and whether **dues are published**; media kit availability; contributor section.
-- **Contact:** a named person and role, or an official inbox / contact form / phone.
+- **Contact:** a named person and role, or an official inbox / contact form / phone. Never use a guessed email, an unverified name from an old page, or a volunteer's private firm email for a commercial request.
+
+Before drafting, remind Vrushank to check the I2I_Outreach workbook (SharePoint / OneDrive): skip anything on **Existing — do not duplicate**, and log each send in **This Month Reach Update**. Never copy contact details into GitHub.
 
 ## 4. Gate
 Draft only if all three pass; otherwise output Not drafted.
@@ -202,3 +204,17 @@ Best regards,
 Vrushank Soni
 Hitech i2i
 www.hitechi2i.com
+
+## 12. Hitech i2i guides (verified 2026-12-18 at https://www.hitechi2i.com/guide/; reverify before use)
+Not used in the email unless Vrushank asks. Use for research fit and follow-up conversations.
+- Title Plant Modernization in the AI Era: An Evaluation Framework for Title Plant Leaders
+- What Is a Title Plant? A Complete Guide for Title Professionals
+- How to Evaluate Title Search Automation: A Buyer's Framework
+- Beyond Accuracy: How to Evaluate Real Estate Document Automation
+- OCR vs. AI: Property Deed Data Extraction
+- Property Deed Types: A Guide for Title Examiners 2026
+- Real Estate Data Quality: Why Property Record Fragmentation Breaks Your Pipeline
+- The Complete Guide to U.S. Property Record Types for Real Estate Data Platforms
+- What Drives Title Search Turnaround Time and How to Reduce It
+
+None are state-specific. Never claim we have state-specific content.
