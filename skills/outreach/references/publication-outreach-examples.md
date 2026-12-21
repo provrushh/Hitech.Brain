@@ -51,7 +51,7 @@ Hi Kelsey,
 
 I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and property record analysis.
 
-The California Real Property Journal's April 2026 coverage of easement relocation and property development aligns well with our expertise in property intelligence and historical ownership records.
+The California Real Property Journal's April 2026 coverage of easement relocation and property development aligns well with our expertise in property data intelligence and historical ownership records.
 
 As part of our 2027 marketing initiatives, we would like to explore advertising and sponsored content opportunities with your publication.
 
