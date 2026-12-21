@@ -18,7 +18,7 @@ Source: Hitech_i2i_Outreach_Email_Drafts (1).docx, the six sections explicitly l
 
 Hi Meredith,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
 Given Probate & Property magazine's readership of legal and real estate professionals, we see a strong alignment between your audience and our expertise.
 
@@ -49,7 +49,7 @@ www.hitechi2i.com
 
 Hi Kelsey,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation, and property record analysis.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and property record analysis.
 
 The California Real Property Journal's April 2026 coverage of easement relocation and property development aligns well with our expertise in property intelligence and historical ownership records.
 
@@ -80,7 +80,7 @@ www.hitechi2i.com
 
 Hi Hilary,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation, and property record analysis.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and property record analysis.
 
 The RPPTL Section's work on Florida's Uniform Title Standards aligns closely with our expertise in property record classification, ownership history, and title examination workflows.
 
@@ -111,7 +111,7 @@ www.hitechi2i.com
 
 Hi Law360 Team,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation, and property record analysis.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and property record analysis.
 
 Given Law360's coverage of real estate law, property transactions, and title insurance, we would like to explore an opportunity to contribute an expert article to your Real Estate Expert Analysis section.
 
