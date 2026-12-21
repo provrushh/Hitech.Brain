@@ -1,4 +1,4 @@
 interface:
   display_name: "Hitech i2i Outreach"
-  short_description: "Short, human membership, advertising and expert article outreach (V13)"
-  default_prompt: "Research each target's specific hook, offering and contact. If verified, draft a three-paragraph Hitech i2i email in the V13 style: 'I'm reaching out on behalf of Hitech i2i...' introduction (no personal name), one combined paragraph on their hook and our intent, and a 'We kindly request you to share...' request. If not verified, report what is missing."
+  short_description: "Locked V13 outreach templates: membership, advertising, expert article"
+  default_prompt: "Follow skills/outreach/SKILL.md exactly (V13 LOCKED). Research the official site, run the gate, then fill the fixed 3-paragraph templates using decision rules R1-R6 only, copying fixed sentences character for character. Output in the fixed Section 8 format. If the gate fails, output Not drafted."

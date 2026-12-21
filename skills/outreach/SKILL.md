@@ -1,190 +1,204 @@
 ---
 name: hitech-outreach
-description: Research and draft Hitech i2i outreach emails for three routes - title association membership, publication advertising and sponsored content, and expert article contributions where a publication has a contributor section. Also writes follow-ups. Use whenever the user asks for outreach, membership inquiries, association emails, advertising, sponsored content, media kit requests, expert article or contributor pitches, or publication outreach for Hitech i2i, or names a title association, bar section or legal publication to contact. Every email needs a verified, specific hook and contact; if research cannot find them, report the gap instead of writing a generic email.
+description: Research and draft Hitech i2i outreach emails with the locked V13 templates for three routes - title association membership, publication advertising and sponsored content, and expert article contributions. Also writes follow-ups. Use whenever the user asks for outreach, a membership inquiry, an association email, advertising, sponsored content, a media kit request, an expert article or contributor pitch for Hitech i2i, or names a title association, bar section or publication to contact. Every email needs a verified hook and contact; if research cannot find them, report the gap instead of writing a generic email.
 ---
 
-# Hitech i2i Outreach — V13 (short, human, authoritative)
+# Hitech i2i Outreach — V13 LOCKED
 
-Updated: 2026-12-21. V13 keeps V11/V12 research, routing, gate and safety rules and changes the email shape: **3 short paragraphs** — company introduction (no personal name), one combined "why them + what we want" paragraph, and a soft "We kindly request you to share…" ask.
+Updated: 2026-12-21. This skill must give the **same email in any model or chat**. So:
 
-Research and draft only. Never send, contact anyone or commit spending. Vrushank (marketing, Hitech i2i) approves everything; manager approval is needed before sending.
+> **LOCK RULE.** Copy every fixed sentence below character for character. Fill only the `[brackets]`, using the decision rules. Do not add, remove, reword, reorder or "improve" sentences, and do not pick synonyms. If no template fits, return **Not drafted** or ask Vrushank. Never improvise.
 
-## 1. Workflow
-1. **Route:** membership, advertising & sponsored content, or expert article (Section 2).
-2. **Research:** a verified hook, audience, offering and contact (Section 3).
-3. **Gate:** no generic emails (Section 4).
-4. **Draft** in the V13 structure (Section 5).
-5. **Deliver** with the header block, contact sheet and open items (Section 8), then run QA (Section 9).
+Research and draft only. Never send, contact anyone or commit spending. Manager approval is needed before sending.
 
-Before drafting, remind Vrushank to check the I2I_Outreach workbook (SharePoint / OneDrive): skip anything on **Existing — do not duplicate**, and log each send in **This Month Reach Update**. Never copy contact details into GitHub. Strategy: `knowledge/outreach-strategy.md`.
+## 1. Workflow (always in this order)
+1. Route (Section 2).
+2. Research the official site (Section 3).
+3. Gate (Section 4). If it fails, output **Not drafted** (Section 9).
+4. Fill the template (Sections 5–6).
+5. Output with the fixed format (Section 8), then run the QA check (Section 10).
 
-`references/` holds the manager's earlier GT emails (V11, five paragraphs) and historical research notes. Use them for research leads and voice only; **the V13 shape below overrides their structure.**
+`references/` holds the old V11 five-paragraph emails and historical research notes. Use them for research leads only. Never copy their structure or wording.
 
 ## 2. Routing
-| Target | Route | Ask for |
-|---|---|---|
-| Land title association, bar section | Membership | Membership options, benefits, fees, joining process |
-| Magazine, newsletter, trade or legal publication | Advertising & sponsored content (commercial contact) | Media kit, editorial calendar, advertising and sponsored content packages, pricing, audience demographics |
-| Publication with a contributor / expert section | Expert article (editorial inbox) | Submission process, editorial guidelines, contributor requirements |
+| Target | Route |
+|---|---|
+| Land title association, bar section | Membership |
+| Magazine, newsletter, trade or legal publication (commercial contact) | Advertising |
+| Publication with a contributor / expert section (editorial inbox) | Expert article |
 
-- One route per email. Never mix them, and never imply payment buys editorial coverage.
-- Never assume Hitech i2i qualifies as a title agent, insurer or attorney member. Use the verified vendor category (associate, affiliate) or ask for the applicable membership options.
+One route per email. Never imply payment buys editorial coverage. Never assume Hitech i2i qualifies as a title agent, insurer or attorney member.
 
-## 3. Research
-Use official pages (About, membership, join/application, advertising, media kit, contributor guidelines, committees, events, newsletters, staff). Open the real pages, not just snippets; note pages that can't be opened.
+## 3. Research (official pages only; open them, not snippets)
+Record, with URL and the date you checked:
+- **Hooks:** named programs, events, newsletters, committees, help desks or coverage. Use official names.
+- **Audience:** e.g. North Carolina's title professionals.
+- **Offering:** membership categories and whether **dues are published**; media kit availability; contributor section.
+- **Contact:** a named person and role, or an official inbox / contact form / phone.
 
-Record, with source URL and date:
-- **Hook:** a named program, newsletter, committee, designation, event or dated coverage (e.g. "OLTA's Title Topics newsletter and Annual Convention education program"). If it is more than ~12 months old, describe it without a date and flag it in open items.
-- **Audience:** who the members or readers are (title agents, searchers, examiners, attorneys).
-- **Offering:** membership category and fee, ad packages, or contributor section.
-- **Contact:** a named person and role, an official inbox, or an official contact form / phone route.
-- **Guides fit:** which Hitech i2i guides (Section 6) suit this audience.
-
-## 4. Gate: no generic emails
-Draft only when all three pass:
+## 4. Gate
+Draft only if all three pass; otherwise output Not drafted.
 | Check | Pass |
 |---|---|
-| G1 Hook | Verified, specific hook plus a relevant Hitech i2i capability |
-| G2 Offering | Verified route and category (or ask for applicable options if vendor eligibility is unclear) |
-| G3 Contact | Verified person, inbox or official contact route on the correct route |
+| G1 Hook | At least one verified, named hook |
+| G2 Offering | Verified route; for membership, a verified category or a clear membership page |
+| G3 Contact | Verified named person, official inbox or official contact route |
 
-If a check fails, return **Not drafted**: what's missing, what was checked (links), what would unlock it.
+## 5. Decision rules (fill the brackets with these, nothing else)
 
-Greeting: a verified named contact by first name ("Hi Michael,"); otherwise the team ("Hi OLTA Membership Team,"). Never use a guessed email, an unverified name from an old page, or a volunteer's private firm email for a commercial request.
+**R1 Audience items (P1):**
+- Associations, title plants, title trade press → `title search, chain-of-title preparation and title plant modernization`
+- Legal publications, bar sections, attorneys → `title search, chain-of-title preparation, and property record analysis`
 
-## 5. Email structure (V13)
-**Three short paragraphs, about 70–100 words in the body**, then the signature. No planning year (no "2027") unless Vrushank asks. Write like a confident industry peer, not a vendor asking for a favour: plain words, short sentences, no filler.
+**R2 Greeting:**
+- A verified named contact → `Hi [First name],`
+- No named contact, but a membership / advertising / editorial inbox → `Hi [Org short name] Membership Team,` / `Hi [Org short name] Advertising Team,` / `Hi [Publication] Editorial Team,`
+- Only a general inbox → `Hi [Org short name] Team,`
 
-**P1 — Company introduction (fixed). Never open with a personal name** ("I'm Vrushank Soni from Hitech i2i…", "My name is…"). The name lives only in the signature.
+**R3 Hook choice:** rank the verified hooks and use the **top two** (or one if only one exists):
+1. A program or service about records, title search, examination, courts or technology (e.g. a court-system help desk, an abstracting program).
+2. The main education event (e.g. Annual Convention education program).
+3. The newsletter or magazine.
+4. A committee.
 
-> I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline [three items].
+Name hooks by their official names, **without dates**. Never cite a session that doesn't exist.
 
-- Title associations / title plant audiences: "title search, chain-of-title preparation and title plant modernization"
-- Legal publications / attorneys: "title search, chain-of-title preparation, and property record analysis"
+**R4 Audience phrase:** state association → `[State]'s title professionals`; national body → `title professionals across the country`; publication → its readers as described on its site (e.g. `real estate attorneys`).
 
-**P2 — Why them + what we want (two sentences, one paragraph).** Sentence 1: what we value in *their* work (the verified hook, said simply). Sentence 2: the route-specific intent, tied to what we bring. Never put the intent in its own one-line paragraph, and never write a bare "That is why we would like to become a member."
+**R5 Membership category phrase:** an associate / affiliate / vendor category is verified → `an associate member` (or `an affiliate member` if that is the name). Otherwise → `a member`.
 
-- *Membership:*
-  > We value how [Org] keeps [audience] connected through [hook]. As [an associate member / a member], we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
-- *Advertising:*
-  > We value [Publication]'s coverage of [topic] for [audience]. We would like to explore advertising and sponsored content with [Publication] to share practical insights from our work in [title search / property record analysis] with your readers.
-- *Expert article:*
-  > We value [Publication]'s coverage of [topic] in [Section]. We would like to contribute an expert article offering a practical perspective on [topic] while supporting informed legal review.
+**R6 Membership request:** pick exactly one:
+- Dues published on the official site, category verified → `the [associate / affiliate] membership benefits and joining process`
+- Dues not published, category verified → `the [associate / affiliate] membership benefits, fees and joining process`
+- Category unclear → `the applicable membership options, benefits, fees and joining process`
 
-Swap "We value" for "We appreciate" or "We like how" across a batch so emails don't read as templated. A guide mention ("…insights from our title guides…") is optional; use it only when a guide fits the audience.
+## 6. Templates (3 paragraphs, 70–100 words in the body)
 
-**P3 — Request (one sentence, "We kindly request you to share" style):**
-- *Membership:* "We kindly request you to share the [associate membership / applicable membership] options, benefits, fees and joining process."
-- *Advertising:* "We kindly request you to share your media kit, editorial calendar and advertising packages, including pricing and audience demographics."
-- *Expert article:* "We kindly request you to share your submission process, editorial guidelines and any requirements for expert contributors."
+**P1 (all routes):**
+> I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline [R1].
 
-Acceptable variant: "We would appreciate it if you could share…". Do not use "Could you please share the applicable membership options, eligibility criteria, benefits, annual fees, and application process?" — too long and list-heavy. No separate closing line.
+Never open with a personal name ("I'm Vrushank Soni from…", "My name is…"). The name appears only in the signature.
 
-**Signature:**
+**P2 — Membership:**
+- Two hooks: `We value how [Org short name] supports [R4], from [hook 1] to [hook 2]. As [R5], we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.`
+- One hook: `We value how [Org short name] supports [R4] through [hook]. As [R5], …` (second sentence identical).
+
+**P2 — Advertising:**
+`We value how [Publication] covers [topic] for [R4], including [hook]. We would like to explore advertising and sponsored content with [Publication] to share practical insights from our work in title search and property records with your readers.`
+
+**P2 — Expert article:**
+`We value how [Publication]'s [Section] covers [topic] for [R4]. We would like to contribute an expert article offering a practical perspective on [proposed topic] while supporting informed legal review.`
+
+**P3 (one sentence):**
+- Membership: `We kindly request you to share [R6].`
+- Advertising: `We kindly request you to share your media kit, editorial calendar and advertising packages, including pricing and audience demographics.`
+- Expert article: `We kindly request you to share your submission process, editorial guidelines and any requirements for expert contributors.`
+
+No closing line. No planning year. No guide names or links unless Vrushank asks.
+
+**Signature (always):**
 
     Best regards,
     Vrushank Soni
     Hitech i2i
     www.hitechi2i.com
 
-## 6. Hitech i2i guides (verified 2026-12-18 at https://www.hitechi2i.com/guide/, reverify before use)
-- Title Plant Modernization in the AI Era: An Evaluation Framework for Title Plant Leaders
-- What Is a Title Plant? A Complete Guide for Title Professionals
-- How to Evaluate Title Search Automation: A Buyer's Framework
-- Beyond Accuracy: How to Evaluate Real Estate Document Automation
-- OCR vs. AI: Property Deed Data Extraction
-- Property Deed Types: A Guide for Title Examiners 2026
-- Real Estate Data Quality: Why Property Record Fragmentation Breaks Your Pipeline
-- The Complete Guide to U.S. Property Record Types for Real Estate Data Platforms
-- What Drives Title Search Turnaround Time and How to Reduce It
-
-None are state-specific. Never claim state-specific content. No guide link in the email unless Vrushank asks.
-
-## 7. Subjects and language
+**Subjects (fixed):**
 | Route | Subject |
 |---|---|
-| Membership (associate) | Associate Membership Inquiry \| Hitech i2i |
-| Membership (options unclear) | Membership Inquiry \| Hitech i2i |
-| Advertising | Advertising and Sponsored Content Opportunities \| Hitech i2i |
-| Expert article | Expert Article Contribution \| [Publication] [Section] |
+| Membership | `Associate Membership Inquiry \| Hitech i2i` (or `Membership Inquiry \| Hitech i2i` when R5 = a member) |
+| Advertising | `Advertising and Sponsored Content Opportunities \| Hitech i2i` |
+| Expert article | `Expert Article Contribution \| [Publication] [Section]` |
 
-Tone: simple, warm, confident US B2B English; reads like a person wrote it. Do not include: a personal name in the body; metrics (99%, <4 hrs, 40+ states), turnaround, customers, team size or coverage claims; invented relationships or prior contact; "educational", "non-promotional", "not a sales pitch"; "aligns closely with our expertise" boilerplate; promises to buy; claims that Hitech i2i owns title plants, issues commitments or policies, or replaces examiners or legal review.
+**Never include:** a personal name in the body; metrics (99%, <4 hrs, 40+ states), turnaround, customers, team size or coverage claims; invented relationships or prior contact; "educational", "non-promotional", "not a sales pitch"; "aligns closely with our expertise"; "Could you please share…"; promises to buy; claims that Hitech i2i owns title plants, issues commitments or policies, or replaces examiners or legal review.
 
-## 8. Output format
-
-    ## [N]. [Organization / Publication]
-    **Purpose:** [Associate membership | Advertising and sponsored content | Expert article]
-    **Contact:** [Name — Role | Team] (source)
-    **Targeting hook:** [hook] (source, date)
-    **To:** [email or official route | To be verified]
-    **Subject:** [subject]
-
-    [email: 3 paragraphs + signature]
-
-Then:
-1. **Contact sheet:** Organization | Contact | Email/route | Purpose | Status.
-2. **Open items:** stale hooks, unverified contacts or offerings, Existing-list check, with links and research date.
-3. Send timing note: Tue–Thu, 9–11 am recipient time (a heuristic, not a guarantee).
-
-Hygiene: strip `utm_*` parameters, no citation leftovers, no placeholders in final drafts.
-
-## 9. QA checklist
-- [ ] Gate passed; hook, offering and contact verified with sources.
-- [ ] Correct route and inbox.
-- [ ] Exactly 3 paragraphs: company intro, why them + what we want, request. Body ~70–100 words.
-- [ ] No personal name in the body; P1 starts "I'm reaching out on behalf of Hitech i2i".
-- [ ] P2 is two sentences: their hook, then our intent and what we bring. No one-line "we want to be your member" paragraph.
-- [ ] P3 uses "We kindly request you to share…" (or "We would appreciate it if you could share…"), not "Could you please share…".
-- [ ] No planning year; no metrics or unapproved claims.
-- [ ] Greeting uses a verified name or the team. Signature complete.
-
-## 10. Follow-ups
-FU1 after 5 business days, FU2 after 7 more; then stop and suggest another verified contact, LinkedIn or a call. Draft only. Two short paragraphs:
+## 7. Follow-ups (fixed)
+FU1 after 5 business days, FU2 after 7 more; then stop and suggest another verified contact, LinkedIn or a call.
 
 > I'm following up on my earlier email regarding [associate membership with Org / advertising and sponsored content with Publication / an expert article for Section].
 >
-> We kindly request you to share [the same requested items] when convenient. We look forward to hearing from you.
+> We kindly request you to share [same item as P3] when convenient. We look forward to hearing from you.
 
-Never invent prior contact or replies.
+## 8. Output format (fixed, in this order, nothing else)
 
-## 11. Approved examples (V13, 2026-12-21)
+    ## [Organization full name] ([short name])
+    **Purpose:** [Associate membership | Membership | Advertising and sponsored content | Expert article]
+    **Contact:** [Name — Role | Team name] ([source URL])
+    **To:** [email or official route]
+    **Hooks used:** [hook 1]; [hook 2] ([source URLs])
+    **Subject:** [subject]
 
-**Membership — Ohio Land Title Association**
+    ---
+    [greeting]
 
-**Subject:** Associate Membership Inquiry | Hitech i2i
+    [P1]
+
+    [P2]
+
+    [P3]
+
+    [signature]
+    ---
+
+    **Contact sheet**
+    | Organization | Contact | Email/route | Purpose | Status |
+
+    **Facts checked** (max 4 bullets: hook, category and dues, contact; each with URL and date checked)
+
+    **Before sending**
+    - Check the I2I_Outreach workbook "Existing — do not duplicate" list, then log the send in "This Month Reach Update".
+    - [Any stale or unverified item, else "Nothing else open."]
+    - Send Tue–Thu, 9–11 am [recipient time zone].
+
+Strip `utm_*` parameters. No placeholders left in the email.
+
+## 9. Not drafted (fixed)
+
+    ## [Organization] — Not drafted
+    **Missing:** [G1 / G2 / G3 and what]
+    **Checked:** [URLs]
+    **To unlock:** [what would fix it]
+
+## 10. QA check (all must be yes)
+- [ ] Gate passed, sources recorded.
+- [ ] Exactly 3 body paragraphs, 70–100 words.
+- [ ] P1 and the fixed parts of P2/P3 match the templates character for character.
+- [ ] Brackets filled by R1–R6 only; no extra adjectives or sentences.
+- [ ] No personal name in the body, no year, no metrics, no closing line.
+- [ ] Output follows Section 8 exactly.
+
+## 11. Reference outputs (a correct run must match these)
+
+**NCLTA, membership** (checked 2026-12-21: Associate Member category with published dues; Enterprise Justice help desk run with the NCBA Real Property Section; Annual Convention; general inbox only)
+
+Subject: Associate Membership Inquiry | Hitech i2i
+
+Hi NCLTA Team,
+
+I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
+
+We value how NCLTA supports North Carolina's title professionals, from its Enterprise Justice help desk with the NCBA Real Property Section to its Annual Convention education program. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
+
+We kindly request you to share the associate membership benefits and joining process.
+
+Best regards,
+Vrushank Soni
+Hitech i2i
+www.hitechi2i.com
+
+**OLTA, membership** (hooks: Annual Convention education program, Title Topics; dues not verified)
+
+Subject: Associate Membership Inquiry | Hitech i2i
 
 Hi OLTA Membership Team,
 
 I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
-We value how OLTA keeps Ohio's land title professionals connected through Title Topics and its Annual Convention education program. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
+We value how OLTA supports Ohio's title professionals, from its Annual Convention education program to its Title Topics newsletter. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
 
-We kindly request you to share the associate membership options, benefits, fees and joining process.
-
-Best regards,
-Vrushank Soni
-Hitech i2i
-www.hitechi2i.com
-
-(Hook to be reverified on the OLTA site before sending.)
-
-**Advertising — pattern**
-
-Hi [Name / Advertising Team],
-
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation, and property record analysis.
-
-We value [Publication]'s coverage of [topic] for [audience]. We would like to explore advertising and sponsored content with [Publication] to share practical insights from our work in title search and property record analysis with your readers.
-
-We kindly request you to share your media kit, editorial calendar and advertising packages, including pricing and audience demographics.
+We kindly request you to share the associate membership benefits, fees and joining process.
 
 Best regards,
 Vrushank Soni
 Hitech i2i
 www.hitechi2i.com
-
-## 12. Approval and sending
-- Draft only. Manager/founder approval is required before sending, including approval of any claims.
-- Send from the official Hitech i2i company email; keep working files in SharePoint.
-- Requesting details is not authorization to buy, join or commit.
-- The latest manager feedback overrides this skill.
