@@ -16,7 +16,7 @@ knowledge/
   research-rules.md        ← verification rules + publication scoring
   data-map.md              ← where every piece of data lives
 skills/
-  outreach/                ← GT-standard outreach emails (V11)
+  outreach/                ← Locked V13 outreach email templates
   content-story/           ← content ideas + SEO/AEO
   video-director/          ← YouTube scripts and video prompts
   fact-check/              ← verify claims, keep / hold / reject

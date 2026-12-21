@@ -1,5 +1,13 @@
 # Changelog
 
+## V13 LOCKED — 2026-12-21
+
+- Lock rule: fixed sentences copied character for character; only brackets change, so every model and chat gives the same email.
+- Decision rules R1–R6 for audience items, greeting, hook ranking, audience phrase, member category and request line (drops fees when dues are published).
+- Removed all optional wording (verb variants, guide mention, "We would appreciate" variant).
+- Fixed output format: header, email, contact sheet, facts checked, before sending. Fixed Not drafted block.
+- NCLTA and OLTA reference outputs added as regression examples.
+
 ## V13 — 2026-12-21
 
 - Three short paragraphs (~70–100 words): company intro, combined "why them + what we want", request.

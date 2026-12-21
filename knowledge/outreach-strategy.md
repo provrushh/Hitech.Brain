@@ -1,7 +1,25 @@
 # Outreach Strategy — publications, journalists, associations
 
 Goal: build Hitech i2i's name in the US title world through **relationships**, not one-off paid blogs.
-Tracker: the **I2I_Outreach** Excel workbook (SharePoint / OneDrive). Email style: `skills/outreach/`.
+Tracker: the **I2I_Outreach** Excel workbook (SharePoint / OneDrive). Email style: `skills/outreach/SKILL.md` (V13 LOCKED). Every model and chat must use those templates word for word.
+
+## Email template (V13 LOCKED, membership)
+Copy fixed text exactly; change only the brackets.
+
+> Hi [Org] Team,
+>
+> I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
+>
+> We value how [Org] supports [State]'s title professionals, from [hook 1] to [hook 2]. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
+>
+> We kindly request you to share the associate membership benefits and joining process. *(If dues are not published: "benefits, fees and joining process".)*
+>
+> Best regards,
+> Vrushank Soni
+> Hitech i2i
+> www.hitechi2i.com
+
+Never put a personal name in the body, never use "Could you please share…", no year, no metrics, no closing line. Advertising and expert article templates, decision rules and output format: `skills/outreach/SKILL.md`.
 
 ## The rule: ask for something specific, not a favour
 | Route | Ask for | Why it works |
