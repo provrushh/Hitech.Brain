@@ -1,5 +1,14 @@
 # Changelog
 
+## V13 — 2026-12-21
+
+- Three short paragraphs (~70–100 words): company intro, combined "why them + what we want", request.
+- No personal name in the body ("I'm Vrushank Soni from…" banned); intro stays "I'm reaching out on behalf of Hitech i2i…". Name only in the signature.
+- Hook and intent merged into one two-sentence paragraph; no standalone "we would like to become a member" line.
+- Request softened to "We kindly request you to share…" with a shorter list; "Could you please share…" retired.
+- Folded in V12 changes: no planning year, no separate closing line, guides list, shorter follow-ups.
+- New approved OLTA membership example and advertising pattern.
+
 ## V11 — 2026-12-15
 
 - Adopted the manager's GT emails as the standard for voice, structure and length.

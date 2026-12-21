@@ -1,4 +1,4 @@
 interface:
   display_name: "Hitech i2i Outreach"
-  short_description: "Manager-standard membership, advertising and expert article outreach"
-  default_prompt: "Research each target's specific hook, offering and contact. If verified, draft a five-paragraph Hitech i2i email in the manager's GT style: standard introduction, hook and alignment, planning-year intent (or expert article perspective), 'Could you please share...?' request, and 'We look forward...' closing. If not verified, report what is missing."
+  short_description: "Short, human membership, advertising and expert article outreach (V13)"
+  default_prompt: "Research each target's specific hook, offering and contact. If verified, draft a three-paragraph Hitech i2i email in the V13 style: 'I'm reaching out on behalf of Hitech i2i...' introduction (no personal name), one combined paragraph on their hook and our intent, and a 'We kindly request you to share...' request. If not verified, report what is missing."
