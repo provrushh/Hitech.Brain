@@ -1,7 +1,7 @@
 # Membership emails — manager GT benchmark
 
-
 > **Superseded structure:** these are the V11 five-paragraph GT emails, kept for history and research leads. New drafts follow the V13 three-paragraph shape in `SKILL.md`.
+
 Source: Hitech_i2i_Outreach_Email_Drafts (1).docx, the six sections explicitly labeled “Here is GT Option”. Email subject, greeting, five body paragraphs and signature are transcribed verbatim. Metadata is a historical research lead; it is not verified for current sending. Use as a writing benchmark only, not as authorization to send. Where the reference is less specific than new-draft QA, preserve it here and improve the evidence in new drafts. Do not copy historical names or addresses without verification.
 
 ## Texas Land Title Association (TLTA)
