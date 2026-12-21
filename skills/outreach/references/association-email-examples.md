@@ -18,7 +18,7 @@ Source: Hitech_i2i_Outreach_Email_Drafts (1).docx, the six sections explicitly l
 
 Hi Michael,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
 TLTA's commitment to advancing industry knowledge through initiatives such as the Abstracting & Examination Fundamentals program aligns closely with our expertise in improving title search workflows and examiner productivity.
 
@@ -49,7 +49,7 @@ www.hitechi2i.com
 
 Hi Cynthia,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
 CLTA's initiatives in risk, privacy, and technology align closely with our expertise in title plant modernization, historical document indexing, data integrity, and human-led validation.
 

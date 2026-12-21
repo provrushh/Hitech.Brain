@@ -5,7 +5,7 @@ description: Research and draft Hitech i2i outreach emails with the locked V13 t
 
 # Hitech i2i Outreach — V13 LOCKED
 
-Updated: 2026-12-21. This skill must give the **same email in any model or chat**. So:
+Updated: 2026-12-21 (v13.1). This skill must give the **same email in any model or chat**. So:
 
 > **LOCK RULE.** Copy every fixed sentence below character for character. Fill only the `[brackets]`, using the decision rules. Do not add, remove, reword, reorder or "improve" sentences, and do not pick synonyms. If no template fits, return **Not drafted** or ask Vrushank. Never improvise.
 
@@ -50,7 +50,7 @@ Draft only if all three pass; otherwise output Not drafted.
 
 **R1 Audience items (P1):**
 - Associations, title plants, title trade press → `title search, chain-of-title preparation and title plant modernization`
-- Legal publications, bar sections, attorneys → `title search, chain-of-title preparation, and property record analysis`
+- Legal publications, bar sections, attorneys → `title search, chain-of-title preparation and property record analysis`
 
 **R2 Greeting:**
 - A verified named contact → `Hi [First name],`
@@ -77,7 +77,7 @@ Name hooks by their official names, **without dates**. Never cite a session that
 ## 6. Templates (3 paragraphs, 70–100 words in the body)
 
 **P1 (all routes):**
-> I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline [R1].
+> I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline [R1].
 
 Never open with a personal name ("I'm Vrushank Soni from…", "My name is…"). The name appears only in the signature.
 
@@ -108,11 +108,11 @@ No closing line. No planning year. No guide names or links unless Vrushank asks.
 **Subjects (fixed):**
 | Route | Subject |
 |---|---|
-| Membership | `Associate Membership Inquiry \| Hitech i2i` (or `Membership Inquiry \| Hitech i2i` when R5 = a member) |
+| Membership | R5 = an associate member → `Associate Membership Inquiry \| Hitech i2i`; R5 = an affiliate member → `Affiliate Membership Inquiry \| Hitech i2i`; R5 = a member → `Membership Inquiry \| Hitech i2i` |
 | Advertising | `Advertising and Sponsored Content Opportunities \| Hitech i2i` |
 | Expert article | `Expert Article Contribution \| [Publication] [Section]` |
 
-**Never include:** a personal name in the body; metrics (99%, <4 hrs, 40+ states), turnaround, customers, team size or coverage claims; invented relationships or prior contact; "educational", "non-promotional", "not a sales pitch"; "aligns closely with our expertise"; "Could you please share…"; promises to buy; claims that Hitech i2i owns title plants, issues commitments or policies, or replaces examiners or legal review.
+**Never include:** "property intelligence platform" without "data"; a personal name in the body; metrics (99%, <4 hrs, 40+ states), turnaround, customers, team size or coverage claims; invented relationships or prior contact; "educational", "non-promotional", "not a sales pitch"; "aligns closely with our expertise"; "Could you please share…"; promises to buy; claims that Hitech i2i owns title plants, issues commitments or policies, or replaces examiners or legal review.
 
 ## 7. Follow-ups (fixed)
 FU1 after 5 business days, FU2 after 7 more; then stop and suggest another verified contact, LinkedIn or a call.
@@ -164,6 +164,7 @@ Strip `utm_*` parameters. No placeholders left in the email.
 ## 10. QA check (all must be yes)
 - [ ] Gate passed, sources recorded.
 - [ ] Exactly 3 body paragraphs, 70–100 words.
+- [ ] P1 says "AI-powered property data intelligence platform" (never "property intelligence platform").
 - [ ] P1 and the fixed parts of P2/P3 match the templates character for character.
 - [ ] Brackets filled by R1–R6 only; no extra adjectives or sentences.
 - [ ] No personal name in the body, no year, no metrics, no closing line.
@@ -177,7 +178,7 @@ Subject: Associate Membership Inquiry | Hitech i2i
 
 Hi NCLTA Team,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
 We value how NCLTA supports North Carolina's title professionals, from its Enterprise Justice help desk with the NCBA Real Property Section to its Annual Convention education program. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
 
@@ -194,7 +195,7 @@ Subject: Associate Membership Inquiry | Hitech i2i
 
 Hi OLTA Membership Team,
 
-I'm reaching out on behalf of Hitech i2i, an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
+I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
 We value how OLTA supports Ohio's title professionals, from its Annual Convention education program to its Title Topics newsletter. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
 

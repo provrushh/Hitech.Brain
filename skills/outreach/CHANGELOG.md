@@ -1,5 +1,12 @@
 # Changelog
 
+## V13.1 — 2026-12-21
+
+- Positioning line is now "AI-powered property data intelligence platform" in every template, example and knowledge file.
+- One list style everywhere (no Oxford comma): "title search, chain-of-title preparation and property record analysis".
+- Subject now follows R5 (associate / affiliate / member), so it can't contradict the body.
+- Greeting rule added to the template in knowledge/outreach-strategy.md.
+
 ## V13 LOCKED — 2026-12-21
 
 - Lock rule: fixed sentences copied character for character; only brackets change, so every model and chat gives the same email.

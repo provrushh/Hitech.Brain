@@ -2,7 +2,7 @@
 
 Website: https://www.hitechi2i.com/ · Parent brand: Hitech Digital
 Market: US residential title, escrow and closing, plus property data, mortgage and PropTech.
-One-line positioning (from the outreach standard): *an AI-powered property intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.*
+One-line positioning (from the outreach standard): *an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.*
 Brand line on the one-pager: **"Hitech i2i prepares the work. Your title professionals examine and decide."**
 
 ## Two products (from the Hitech Digital one-pager)
