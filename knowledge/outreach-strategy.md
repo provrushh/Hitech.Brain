@@ -10,7 +10,7 @@ Copy fixed text exactly; change only the brackets. Greeting: "Hi [First name]," 
 >
 > I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 >
-> We value how [Org] supports [State]'s title professionals, from [hook 1] to [hook 2]. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
+> We would like to become an associate member, contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges. We value how [Org] supports [State]'s title professionals, from [hook 1] to [hook 2].
 >
 > We kindly request you to share the associate membership benefits and joining process. *(If dues are not published: "benefits, fees and joining process".)*
 >

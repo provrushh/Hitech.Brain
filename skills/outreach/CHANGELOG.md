@@ -1,5 +1,9 @@
 # Changelog
 
+## V13.2 — 2026-12-22
+
+- Membership P2 order flipped: intent first ("We would like to become an associate member, contribute…"), hook second ("We value how [Org] supports…"). NCLTA and OLTA examples updated.
+
 ## V13.1 — 2026-12-21
 
 - Positioning line is now "AI-powered property data intelligence platform" in every template, example and knowledge file.
