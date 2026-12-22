@@ -31,6 +31,7 @@ Full map: `knowledge/data-map.md`.
 | Anything about the company, products, claims | `knowledge/company.md`, `knowledge/claims-to-confirm.md` |
 | Who we talk to and what they care about | `knowledge/audience.md` |
 | Outreach, membership, media kit, contributor pitch, follow-ups | `knowledge/outreach-strategy.md` + `skills/outreach/` |
+| Journalist / editor / contributor-desk emails | `knowledge/outreach-strategy.md` + `skills/journalist-outreach/` |
 | Content ideas, blogs, LinkedIn, SEO | `knowledge/content-playbook.md` + `skills/content-story/` |
 | YouTube / video scripts and prompts | `skills/video-director/` |
 | Daily or weekly news | `Hitech.News` repo |

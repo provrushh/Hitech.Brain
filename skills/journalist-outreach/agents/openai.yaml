@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hitech i2i Journalist Outreach"
+  short_description: "Human-written collaboration emails to journalists, editors and contributor desks"
+  default_prompt: "Follow skills/journalist-outreach/SKILL.md. Skip title-beat journalists, start with High authority, open each journalist's recent article, then write 3 short human paragraphs (their article, who we are + one offer + one guide) ending with a line asking to discuss how we can collaborate. No media kit, pricing or metrics. Output in the Section 9 format."

@@ -17,6 +17,7 @@ knowledge/
   data-map.md              ← where every piece of data lives
 skills/
   outreach/                ← Locked V13 outreach email templates
+  journalist-outreach/     ← collaboration emails to journalists and editors
   content-story/           ← content ideas + SEO/AEO
   video-director/          ← YouTube scripts and video prompts
   fact-check/              ← verify claims, keep / hold / reject
