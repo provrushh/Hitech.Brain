@@ -5,7 +5,7 @@ description: Research and draft Hitech i2i outreach emails with the locked V13 t
 
 # Hitech i2i Outreach — V13 LOCKED
 
-Updated: 2026-12-21 (v13.1). This skill must give the **same email in any model or chat**. So:
+Updated: 2026-12-22 (v13.2). This skill must give the **same email in any model or chat**. So:
 
 > **LOCK RULE.** Copy every fixed sentence below character for character. Fill only the `[brackets]`, using the decision rules. Do not add, remove, reword, reorder or "improve" sentences, and do not pick synonyms. If no template fits, return **Not drafted** or ask Vrushank. Never improvise.
 
@@ -82,8 +82,9 @@ Name hooks by their official names, **without dates**. Never cite a session that
 Never open with a personal name ("I'm Vrushank Soni from…", "My name is…"). The name appears only in the signature.
 
 **P2 — Membership:**
-- Two hooks: `We value how [Org short name] supports [R4], from [hook 1] to [hook 2]. As [R5], we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.`
-- One hook: `We value how [Org short name] supports [R4] through [hook]. As [R5], …` (second sentence identical).
+- Two hooks: `We would like to become [R5], contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges. We value how [Org short name] supports [R4], from [hook 1] to [hook 2].`
+- One hook: first sentence identical, then `We value how [Org short name] supports [R4] through [hook].`
+- Order is fixed: intent first, hook second.
 
 **P2 — Advertising:**
 `We value how [Publication] covers [topic] for [R4], including [hook]. We would like to explore advertising and sponsored content with [Publication] to share practical insights from our work in title search and property records with your readers.`
@@ -180,7 +181,7 @@ Hi NCLTA Team,
 
 I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
-We value how NCLTA supports North Carolina's title professionals, from its Enterprise Justice help desk with the NCBA Real Property Section to its Annual Convention education program. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
+We would like to become an associate member, contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges. We value how NCLTA supports North Carolina's title professionals, from its Enterprise Justice help desk with the NCBA Real Property Section to its Annual Convention education program.
 
 We kindly request you to share the associate membership benefits and joining process.
 
@@ -197,7 +198,7 @@ Hi OLTA Membership Team,
 
 I'm reaching out on behalf of Hitech i2i, an AI-powered property data intelligence platform that helps title and real estate professionals streamline title search, chain-of-title preparation and title plant modernization.
 
-We value how OLTA supports Ohio's title professionals, from its Annual Convention education program to its Title Topics newsletter. As an associate member, we would like to contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges.
+We would like to become an associate member, contribute practical insights from our hands-on work with AI in title search and examination support, and learn from your members' everyday challenges. We value how OLTA supports Ohio's title professionals, from its Annual Convention education program to its Title Topics newsletter.
 
 We kindly request you to share the associate membership benefits, fees and joining process.
 
