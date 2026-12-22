@@ -47,11 +47,13 @@ Skip: outlets on the **Existing — do not duplicate** list (another team runs t
 - [ ] Right route (membership, media kit or contributor)
 - [ ] Logged in the workbook (This Month Reach Update)
 
-## Journalists: what to look for
-- Beat: title, mortgage tech, PropTech, AI in finance, real property law
-- Recent articles (last 3 months) about AI, automation, fraud or title
-- Pitch them a **data point or an opinion**, not a product
-- Reference the article you read. Keep the pitch to 3 short paragraphs
+## Journalists
+Email style: `skills/journalist-outreach/SKILL.md` (human-written, not a locked template).
+- Skip title-beat journalists (covered by membership outreach). High authority first
+- Beat: mortgage tech, PropTech, AI in finance, banking, data / document AI
+- Reference one recent article (last 3 months) of theirs, then offer one thing: a source, a contributed piece or a guide
+- No media kit, pricing or paid ask. No product pitch
+- 3 short paragraphs, always ending with a line asking to discuss how we can collaborate
 
 ## Follow-ups
 FU1 after 5 business days, FU2 after 7 more. Then stop, try another verified contact, LinkedIn or a call.
